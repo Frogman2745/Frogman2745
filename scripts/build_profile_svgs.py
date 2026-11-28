@@ -213,6 +213,30 @@ def scene_browser(accent):
     return "".join(out), css
 
 
+def scene_tactical(accent):
+    # Stylized tactical display: grid, flight tracks, pulsing incidents, a locked target.
+    grid = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="190" stroke="{LINE}"/>' for x in range(0, 231, 46))
+    grid += "".join(f'<line x1="0" y1="{y}" x2="230" y2="{y}" stroke="{LINE}"/>' for y in range(0, 191, 38))
+    body = f"""<rect x="0" y="0" width="230" height="190" rx="8" fill="#ffffff04" stroke="{LINE}"/>{grid}
+<path d="M40 30 L70 60 L62 96 L96 128 L120 176" fill="none" stroke="{accent}" stroke-opacity=".35" stroke-width="10" stroke-linejoin="round"/>
+<g class="inc"><circle cx="66" cy="52" r="6" fill="{RED}"/><circle cx="66" cy="52" r="12" fill="none" stroke="{RED}" class="ring fb"/></g>
+<g class="inc"><circle cx="150" cy="120" r="6" fill="{RED}"/><circle cx="150" cy="120" r="12" fill="none" stroke="{RED}" class="ring fb" style="animation-delay:.8s"/></g>
+<path d="M20 160 Q110 40 200 30" fill="none" stroke="{DIM}" stroke-dasharray="4 5"/>
+<g class="t1"><path d="M0 -5 L10 0 L0 5 L2 0 Z" fill="{AMBER}"/></g>
+<g class="t2"><path d="M0 -5 L10 0 L0 5 L2 0 Z" fill="{accent}"/></g>
+<g class="lock fb"><rect x="136" y="106" width="28" height="28" fill="none" stroke="{accent}" stroke-width="2" stroke-dasharray="7 14"/></g>
+<text x="8" y="184" class="mono" font-size="9" fill="{MUTED}">TARGETS 53 · SYNTHETIC</text>"""
+    css = """@keyframes ring{from{transform:scale(.5);opacity:1}to{transform:scale(1.7);opacity:0}}
+.ring{transform-origin:center;animation:ring 1.6s ease-out infinite}
+@keyframes t1{0%{transform:translate(20px,160px) rotate(-50deg)}50%{transform:translate(110px,96px) rotate(-30deg)}100%{transform:translate(200px,30px) rotate(-10deg)}}
+.t1{transform:translate(110px,96px) rotate(-30deg);animation:t1 5s linear infinite}
+@keyframes t2{0%,100%{transform:translate(190px,170px) rotate(200deg)}50%{transform:translate(160px,132px) rotate(220deg)}}
+.t2{transform:translate(160px,132px) rotate(220deg);animation:t2 4s ease-in-out infinite}
+@keyframes lock{0%,100%{transform:scale(1.3);opacity:.4}50%{transform:scale(1);opacity:1}}
+.lock{transform-origin:center;animation:lock 2s ease-in-out infinite}"""
+    return body, css
+
+
 CARDS = [
     ("security-evidence-workbench", "01", "GRC / SECURITY ANALYST", "Security Evidence\nWorkbench", "1,769",
      "CISA KEV entries, SHA-256 pinned", ["Python", "SQLite", "NIST CSF 2.0"], GREEN, scene_hash_chain,
@@ -229,7 +253,10 @@ CARDS = [
     ("tankerline", "05", "OPERATIONS / AI OPS", "Tankerline", "0",
      "hard-constraint violations · 120 scenarios", ["OR-Tools CP-SAT", "FastAPI"], RED, scene_radar,
      "Tankerline: 0 hard-constraint violations across 120 seeded scenarios; a solver proposes and a human approves every plan"),
-    ("froghaus-studios", "06", "CLIENT WORK", "Froghaus Studios", "1 client",
+    ("osiris", "06", "OPERATIONS", "OSIRIS\nTactical Map", "54",
+     "Vitest tests in CI · synthetic data", ["React 19", "TypeScript", "Canvas 2D"], "#22D3EE", scene_tactical,
+     "OSIRIS tactical map: React and TypeScript wildfire-operations simulation, 54 tests in CI, synthetic data"),
+    ("froghaus-studios", "07", "CLIENT WORK", "Froghaus Studios", "1 client",
      "SoCal Marine Services · in progress", ["React", "Vercel", "Node"], VIOLET, scene_browser,
      "Froghaus Studios: web design and development; client site for SoCal Marine Services in progress"),
 ]

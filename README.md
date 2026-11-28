@@ -16,7 +16,7 @@ Four years at CAL FIRE (2020–2024) as a firefighter, EMT, and air base manager
 
 <a href="https://github.com/Frogman2745/Security-Evidence-Workbench"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
 <a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://froghausstudios.com/work/three-way-match-reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
-<a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://froghausstudios.com"><img src="assets/card-froghaus-studios.svg" width="49%" alt="Froghaus Studios: web design and client builds"></a>
+<a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/card-osiris.svg" width="49%" alt="OSIRIS tactical map: wildfire-operations simulation, 54 tests in CI, synthetic data"></a>
 
 ### 1. Security Evidence Workbench · GRC / security analyst
 **Problem:** a public list of exploited vulnerabilities doesn't tell a team which of its own assets to review first, or leave a record of why.
@@ -48,13 +48,21 @@ Four years at CAL FIRE (2020–2024) as a firefighter, EMT, and air base manager
 **Result:** 0 hard-constraint violations across 120 seeded scenarios. On my own blind calls as a former air base manager, the solver agreed on 1 of 3, and the [live demo](https://tankerline.fly.dev) shows the two it got wrong. CI runs 711 unit tests and 17 browser tests against the production Docker image ([latest run](https://github.com/Frogman2745/tankerline/actions/runs/42547645314)). Synthetic scenarios; not for operational use.
 [Repo](https://github.com/Frogman2745/tankerline) · [Live demo](https://tankerline.fly.dev) · [Case study](https://froghausstudios.com/work/tankerline-wildfire-allocation)
 
-### 6. Froghaus Studios · client work
+### 6. OSIRIS Tactical Map · operations
+**Problem:** during a large wildfire, aircraft status, base loading, and data-pipeline health sit in separate tools, so an operator builds the picture by hand.
+**Built:** a React 19 + TypeScript simulation that puts them on one screen: a Canvas 2D statewide map of aircraft, bases, and incidents with click-through aircraft dossiers, base allocation, and a pipeline view, plus a WebSocket server for shared sessions.
+**Check it:** `npm ci && npm test` runs 54 Vitest tests, which CI also runs with a type check and a production build. All data is synthetic; there is no connection to any agency system.
+
+<a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/osiris-tactical-map.jpg" width="100%" alt="OSIRIS tactical map: statewide California map with simulated airtankers, bases and incidents, and a selected aircraft's dossier (synthetic data)"></a>
+
+[Repo](https://github.com/Frogman2745/osiris-tactical-radar) · [Case study](https://froghausstudios.com/work/osiris-wildfire-operations)
+
+### 7. Froghaus Studios · client work
 Websites for small businesses, from discovery through deployment and handoff, so the owner can run the site afterward. Currently building the website and service-request system for SoCal Marine Services LLC (in progress). [froghausstudios.com](https://froghausstudios.com) is my own build.
 
 ## Other work
 
 - [x870e-product-analysis](https://github.com/Frogman2745/x870e-product-analysis): pricing case study on three premium AMD motherboards, with sourced specs and buyer-type scoring.
-- [osiris-tactical-radar](https://github.com/Frogman2745/osiris-tactical-radar): React + TypeScript wildfire-operations simulation on synthetic data.
 - [Slabscope](https://froghausstudios.com/work/slabscope): trading-card price guide that prices only from cited comparable sales (in development).
 
 ## Operations background
