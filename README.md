@@ -6,55 +6,59 @@
 
 # Nicholas Marnocha
 
-**Former CAL FIRE air base manager building security, data, and automation tools.**
+<img src="assets/headline.svg" width="100%" alt="Former CAL FIRE air base manager building security, data, and automation tools. Open to security / GRC, data and reporting, operations and logistics, AI operations.">
 
-Four years running helicopter and air tanker base operations at CAL FIRE, now building security-compliance tooling, data analysis, and AI-assisted automation. Each project below states its source data, how to check its result, and what it does not prove.
+Four years at CAL FIRE (2020–2024) as a firefighter, EMT, and air base manager, running helicopter and air tanker operations. Now I build security-compliance tools, data analysis, and automation. Each project below says where its data comes from, how to check the result, and what it does not prove.
 
 [Résumé (PDF)](https://froghausstudios.com/Nicholas-Marnocha-Resume.pdf) · [Portfolio](https://froghausstudios.com) · [LinkedIn](https://www.linkedin.com/in/nicholas-m-a36726260/) · nick@froghausstudios.com
 
 ## Selected work
 
+<a href="https://github.com/Frogman2745/Security-Evidence-Workbench"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
+<a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://froghausstudios.com/work/three-way-match-reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
+<a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://froghausstudios.com"><img src="assets/card-froghaus-studios.svg" width="49%" alt="Froghaus Studios: web design and client builds"></a>
+
 ### 1. Security Evidence Workbench · GRC / security analyst
 **Problem:** a public list of exploited vulnerabilities doesn't tell a team which of its own assets to review first, or leave a record of why.
-**Built:** a Python + SQLite review queue that matches the [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog against a synthetic asset inventory, holds every match for human version/configuration review, records decisions in a hash-linked log, and maps the evidence to NIST CSF 2.0.
-**Check it:** `python validate_feed.py` verifies all 1,769 KEV entries against the pinned SHA-256; `python test_review_app.py` edits a recorded decision and shows the log catching it.
+**Built:** a review queue that matches the [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog against a sample asset inventory, holds every match for a person to confirm, keeps a log of each decision that shows if it was edited later, and maps the evidence to NIST CSF 2.0.
+**Check it:** `python validate_feed.py` confirms all 1,769 entries match the exact CISA snapshot; `python test_review_app.py` edits a saved decision and shows the edit being caught.
 [Repo](https://github.com/Frogman2745/Security-Evidence-Workbench) · [Screenshot of the running app](https://github.com/Frogman2745/Security-Evidence-Workbench/blob/main/docs/overview.png) · [Case study](https://froghausstudios.com/work/security-evidence-workbench)
 
 ### 2. Cyber Disclosure Evidence Monitor · GRC
-**Problem:** public companies now disclose cybersecurity governance in Form 10-K Item 1C, and summaries of those disclosures drift from what the filing actually says.
-**Built:** a standard-library Python tool that checks each paraphrased observation for Microsoft, Alphabet, and Amazon against a text anchor in the hashed SEC filing, exports a review register, and keeps an append-only, hash-chained review log.
-**Check it:** `python fetch_sources.py` downloads the three filings (set `SEC_USER_AGENT` first, as the SEC requires); then `python demo_workflow.py` verifies 6 of 6 anchors, records a labeled example decision, changes the wording, tampers with the log, and shows both being caught. It does not rate or rank the companies.
+**Problem:** public companies must now describe their cybersecurity governance in their annual 10-K, and summaries of those disclosures drift from what the filing actually says.
+**Built:** a tool that ties each summary point for Microsoft, Alphabet, and Amazon to the exact passage in the SEC filing, exports a review register, and flags a reviewer's decision as stale if the filing or the summary changes.
+**Check it:** `python fetch_sources.py` downloads the three filings (set `SEC_USER_AGENT` first, as the SEC requires); then `python demo_workflow.py` matches 6 of 6 passages and shows a changed summary and an edited log both being caught. It does not rate or rank the companies.
 [Repo](https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor)
 
 ### 3. Airline Reliability Analytics · data / reporting analyst
-**Problem:** carrier on-time rates are easy to misstate when months and carriers are averaged instead of weighted.
-**Built:** a Python pipeline from raw BTS on-time archives (pinned by SHA-256) to SQLite with row-balance constraints, a standalone HTML dashboard, and an editable Power BI report with weighted measures and a 17,291-row route explorer.
-**Check it:** `python load_sqlite.py` loads 20 carrier-month rows and verifies they reconcile to 1,158,590 flights for January–February 2025.
+**Problem:** airline on-time rates are easy to misstate when percentages are averaged instead of weighted by flights.
+**Built:** a Python pipeline from raw federal (BTS) on-time data to SQLite, a standalone HTML dashboard, and an editable Power BI report with a route explorer.
+**Result:** 80.13% of 1.16 million January–February 2025 flights arrived on time. Hawaiian ranked first (84.65%), and every flight is accounted for as on time, late, cancelled, or diverted. `python load_sqlite.py` reproduces the 1,158,590 total.
 [Repo](https://github.com/Frogman2745/Airline-Reliability-Analytics) · [Live dashboard](https://froghausstudios.com/downloads/airline-reliability-dashboard.html) · [Case study](https://froghausstudios.com/work/airline-reliability-analytics)
 
 ### 4. Three-Way Match & Inventory Reconciliation · data / operations analyst
-**Problem:** invoice, purchase-order, and receiving records disagree, and an audit has to show which exceptions are real.
-**Built:** 12 SQL/Python audit rules over a frozen SQLite dataset for a fictional fire-retardant supply operation, an Excel cross-check, and a five-page Power BI report.
-**Result:** 43,020 rule-level tests, 200 findings on 191 records. Scored against seeded ground truth: 96% precision / 84.4% recall under lenient matching, 66% / 70% on exact records. Synthetic data; 10 of the 12 rules were AI-generated and are labeled that way.
-[Case study](https://froghausstudios.com/work/three-way-match-reconciliation)
+**Problem:** purchase orders, receiving records, and invoices disagree, and an audit has to show which exceptions are real.
+**Built:** 12 SQL/Python audit rules over a frozen SQLite dataset for a fictional fire-retardant supplier, an Excel cross-check, and a five-page Power BI report.
+**Result:** 43,020 rule checks produced 200 findings on 191 records. Scored against a hidden answer key: 96% precision and 84.4% recall under lenient matching, 66% and 70% on exact records. Synthetic data; 10 of the 12 rules were AI-generated and are labeled that way, and the scoring is how I checked them.
+[Report (PDF)](https://froghausstudios.com/downloads/three-way-match-report.pdf) · [Case study](https://froghausstudios.com/work/three-way-match-reconciliation)
 
 ### 5. Tankerline · operations / AI operations
 **Problem:** in the first minutes of a wildfire, an air base decides which airtankers go to which fire, under supervision and daylight rules.
-**Built:** a decision-support system where an OR-Tools CP-SAT solver proposes a plan, an independent validator re-checks it against hard constraints, and a human approves it. A language model only parses dispatcher text and retrieves SOP passages with page citations; it cannot assign an aircraft.
-**Check it:** the [live demo](https://tankerline.fly.dev) puts the solver's plan beside the closest-resource plan, and shows where the solver disagrees with my own blind calls as a former air base manager. Synthetic scenarios; not for operational use. Repository is private for now.
+**Built:** an OR-Tools CP-SAT solver proposes a plan, a separate validator re-checks it against hard rules, and a human approves it. A language model only reads dispatcher notes and finds SOP passages with page citations; it cannot assign an aircraft.
+**Result:** 0 hard-constraint violations across 120 seeded scenarios. On my own blind calls as a former air base manager, the solver agreed on 1 of 3, and the [live demo](https://tankerline.fly.dev) shows the two it got wrong. Synthetic scenarios; not for operational use. Repository is private for now.
 
 ### 6. Froghaus Studios · client work
-**Problem:** small businesses need a site they can run after the developer leaves.
-**Built:** sites from discovery through deployment and ownership handoff. Currently building the website and service-request system for SoCal Marine Services LLC (in progress). [froghausstudios.com](https://froghausstudios.com) is my own build, running on Vercel.
+Websites for small businesses, from discovery through deployment and handoff, so the owner can run the site afterward. Currently building the website and service-request system for SoCal Marine Services LLC (in progress). [froghausstudios.com](https://froghausstudios.com) is my own build.
 
 ## Other work
 
-- [x870e-product-analysis](https://github.com/Frogman2745/x870e-product-analysis): product case study comparing three premium AMD X870E motherboards with sourced specs and weighted scoring.
+- [x870e-product-analysis](https://github.com/Frogman2745/x870e-product-analysis): pricing case study on three premium AMD motherboards, with sourced specs and buyer-type scoring.
 - [osiris-tactical-radar](https://github.com/Frogman2745/osiris-tactical-radar): React + TypeScript wildfire-operations simulation on synthetic data.
-- [Slabscope](https://froghausstudios.com/work/slabscope): trading-card price guide that prices only from cited comparable sales, with Ed25519-signed in-person trades (in development).
-- [Accord](https://github.com/Frogman2745/Accord-Court-App): co-parenting communication platform designed around court-ready records (in development; design notes only so far).
+- [Slabscope](https://froghausstudios.com/work/slabscope): trading-card price guide that prices only from cited comparable sales (in development).
 
 ## Operations background
+
+<img src="assets/timeline.svg" width="100%" alt="Career timeline: Seal Beach Lifeguard Association 2014–2020; CAL FIRE air base manager, firefighter and EMT 2020–2024; Gold's Gym SoCal 2024–2025; Froghaus Studios 2025–now; WGU B.S. Cybersecurity & Information Assurance begins January 2027.">
 
 - **CAL FIRE, Air Base Manager / Firefighter / EMT (May 2020 – Feb 2024):** ran a helicopter and air tanker base (Black Hawk, Super Huey, S-2, OV-10, C-130), sequencing aircraft, crews, and retardant loads under time pressure.
 - Reconciled retardant load tickets and manifests against delivered quantities and escalated discrepancies before dispatch.
@@ -63,10 +67,10 @@ Four years running helicopter and air tanker base operations at CAL FIRE, now bu
 
 ## Certifications
 
-- AWS Generative AI and AI Agents with Amazon Bedrock — Professional Certificate (Amazon Web Services via Coursera, Sep 2026)
-- Google AI — Professional Certificate (Google via Coursera, Aug 2026)
-- Google AI Essentials — Specialization (Google via Coursera, Aug 2026)
-- Anthropic — AI Fluency: Framework & Foundations; Claude 101
+- AWS Generative AI and AI Agents with Amazon Bedrock — Professional Certificate, Amazon Web Services via Coursera, Sep 2026 ([verify](https://coursera.org/verify/professional-cert/97SHUD3WHI5Y))
+- Google AI — Professional Certificate, Google via Coursera, Aug 2026 ([verify](https://coursera.org/verify/professional-cert/RUERYK9G5M3N))
+- Google AI Essentials — Specialization, Google via Coursera, Aug 2026 ([verify](https://coursera.org/verify/specialization/XF9HXJGP5L0S))
+- Anthropic — AI Fluency: Framework & Foundations; Claude 101 (2026)
 - CompTIA Security+ — in progress, target 2027
 
 ## Education
@@ -78,5 +82,3 @@ Four years running helicopter and air tanker base operations at CAL FIRE, now bu
 ## Open to
 
 Security analyst / GRC · data & reporting analyst · operations & logistics · AI operations — remote or Southern California.
-
-<sub>Facts on this page come from [profile-facts.md](profile-facts.md).</sub>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Security Evidence Workbench: 1,769 CISA KEV entries pinned by SHA-256, hash-linked review log">
+<title>Security Evidence Workbench: 1,769 CISA KEV entries pinned by SHA-256, hash-linked review log</title>
+<style>
+  .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+  .fb{transform-box:fill-box}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+  @keyframes fade{from{opacity:0}}
+  @keyframes edge{to{stroke-dashoffset:-1000}}
+  @keyframes blink{50%{opacity:.15}}
+  .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  .edge{stroke-dasharray:90 910;animation:edge 7s linear infinite}
+  .blink{animation:blink 1.4s steps(2) infinite}
+  @keyframes dot{0%,8%{opacity:.15}12%,100%{opacity:1}}
+.dot{animation:dot 4.6s ease-out infinite}
+@keyframes ok{0%,55%{opacity:0}62%,100%{opacity:1}}
+.ok{animation:ok 4.6s ease-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#10B981"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="#0E0E14" stroke="#23232D"/>
+<circle cx="520" cy="40" r="150" fill="url(#glow)"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="#10B981" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>
+<g class="rise" style="animation-delay:.05s">
+  <circle cx="34" cy="38" r="4.5" fill="#10B981" class="blink"/>
+  <text x="46" y="42" class="mono" font-size="11.5" letter-spacing="1.6" fill="#9A9AA6">01 · GRC / SECURITY ANALYST</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+  <text x="28" y="84" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Security Evidence</text>
+  <text x="28" y="114" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Workbench</text>
+</g>
+<g class="rise" style="animation-delay:.3s">
+  <text x="28" y="180" class="sans" font-size="38" font-weight="800" fill="#10B981">1,769</text>
+  <text x="28" y="204" class="mono" font-size="12" fill="#9A9AA6">CISA KEV entries, SHA-256 pinned</text>
+</g>
+<g class="rise" style="animation-delay:0.55s"><rect x="28" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="35" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Python</text></g><g class="rise" style="animation-delay:0.61s"><rect x="95.6" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="102.6" y="264" class="mono" font-size="11.5" fill="#9A9AA6">SQLite</text></g><g class="rise" style="animation-delay:0.67s"><rect x="163.2" y="248" width="105" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="170.2" y="264" class="mono" font-size="11.5" fill="#9A9AA6">NIST CSF 2.0</text></g>
+<g transform="translate(330 58)"><g class="blk" style="animation-delay:0.00s">
+  <rect x="20" y="0" width="150" height="26" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="17" class="mono" font-size="11" fill="#9A9AA6">#1 a3f9…</text>
+  <circle cx="152" cy="13" r="5" fill="#10B981" class="dot" style="animation-delay:0.00s"/>
+</g><line x1="95" y1="26" x2="95" y2="34" stroke="#4A4A55" stroke-width="2"/><g class="blk" style="animation-delay:0.45s">
+  <rect x="20" y="34" width="150" height="26" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="51" class="mono" font-size="11" fill="#9A9AA6">#2 7c21…</text>
+  <circle cx="152" cy="47" r="5" fill="#10B981" class="dot" style="animation-delay:0.45s"/>
+</g><line x1="95" y1="60" x2="95" y2="68" stroke="#4A4A55" stroke-width="2"/><g class="blk" style="animation-delay:0.90s">
+  <rect x="20" y="68" width="150" height="26" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="85" class="mono" font-size="11" fill="#9A9AA6">#3 e04b…</text>
+  <circle cx="152" cy="81" r="5" fill="#10B981" class="dot" style="animation-delay:0.90s"/>
+</g><line x1="95" y1="94" x2="95" y2="102" stroke="#4A4A55" stroke-width="2"/><g class="blk" style="animation-delay:1.35s">
+  <rect x="20" y="102" width="150" height="26" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="119" class="mono" font-size="11" fill="#9A9AA6">#4 19d6…</text>
+  <circle cx="152" cy="115" r="5" fill="#10B981" class="dot" style="animation-delay:1.35s"/>
+</g><line x1="95" y1="128" x2="95" y2="136" stroke="#4A4A55" stroke-width="2"/><g class="blk" style="animation-delay:1.80s">
+  <rect x="20" y="136" width="150" height="26" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="153" class="mono" font-size="11" fill="#9A9AA6">#5 b8e2…</text>
+  <circle cx="152" cy="149" r="5" fill="#10B981" class="dot" style="animation-delay:1.80s"/>
+</g><g class="ok"><rect x="20" y="174" width="150" height="20" rx="10" fill="#10B981" fill-opacity=".14"/>
+<text x="95" y="188" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#10B981">CHAIN VERIFIED</text></g></g>
+</svg>

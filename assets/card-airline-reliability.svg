@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Airline Reliability Analytics: 1,158,590 flights reconciled; on-time rate by carrier">
+<title>Airline Reliability Analytics: 1,158,590 flights reconciled; on-time rate by carrier</title>
+<style>
+  .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+  .fb{transform-box:fill-box}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+  @keyframes fade{from{opacity:0}}
+  @keyframes edge{to{stroke-dashoffset:-1000}}
+  @keyframes blink{50%{opacity:.15}}
+  .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  .edge{stroke-dasharray:90 910;animation:edge 7s linear infinite}
+  .blink{animation:blink 1.4s steps(2) infinite}
+  @keyframes grow{from{transform:scaleY(0)}}
+.bar{transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#10B981"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="#0E0E14" stroke="#23232D"/>
+<circle cx="520" cy="40" r="150" fill="url(#glow)"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="#60A5FA" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>
+<g class="rise" style="animation-delay:.05s">
+  <circle cx="34" cy="38" r="4.5" fill="#60A5FA" class="blink"/>
+  <text x="46" y="42" class="mono" font-size="11.5" letter-spacing="1.6" fill="#9A9AA6">03 · DATA / REPORTING</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+  <text x="28" y="84" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Airline Reliability</text>
+  <text x="28" y="114" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Analytics</text>
+</g>
+<g class="rise" style="animation-delay:.3s">
+  <text x="28" y="180" class="sans" font-size="38" font-weight="800" fill="#60A5FA">1,158,590</text>
+  <text x="28" y="204" class="mono" font-size="12" fill="#9A9AA6">flights reconciled, Jan–Feb 2025</text>
+</g>
+<g class="rise" style="animation-delay:0.55s"><rect x="28" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="35" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Python</text></g><g class="rise" style="animation-delay:0.61s"><rect x="95.6" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="102.6" y="264" class="mono" font-size="11.5" fill="#9A9AA6">SQLite</text></g><g class="rise" style="animation-delay:0.67s"><rect x="163.2" y="248" width="75" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="170.2" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Power BI</text></g>
+<g transform="translate(330 58)"><line x1="2" y1="165" x2="226" y2="165" stroke="#4A4A55"/><text x="2" y="200" class="mono" font-size="9.5" fill="#4A4A55">on-time %, axis from 70</text><rect x="8" y="36.8" width="18" height="128.2" rx="3" fill="#60A5FA" fill-opacity="0.95" class="bar fb" style="animation-delay:0.40s"/>
+<text x="17" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">HA</text><rect x="35" y="41.1" width="18" height="123.9" rx="3" fill="#60A5FA" fill-opacity="0.88" class="bar fb" style="animation-delay:0.49s"/>
+<text x="44" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">WN</text><rect x="62" y="63.1" width="18" height="101.9" rx="3" fill="#60A5FA" fill-opacity="0.81" class="bar fb" style="animation-delay:0.58s"/>
+<text x="71" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">NK</text><rect x="89" y="73.4" width="18" height="91.6" rx="3" fill="#60A5FA" fill-opacity="0.74" class="bar fb" style="animation-delay:0.67s"/>
+<text x="98" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">DL</text><rect x="116" y="78.1" width="18" height="86.9" rx="3" fill="#60A5FA" fill-opacity="0.67" class="bar fb" style="animation-delay:0.76s"/>
+<text x="125" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">UA</text><rect x="143" y="82.3" width="18" height="82.7" rx="3" fill="#60A5FA" fill-opacity="0.60" class="bar fb" style="animation-delay:0.85s"/>
+<text x="152" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">AS</text><rect x="170" y="89.5" width="18" height="75.5" rx="3" fill="#60A5FA" fill-opacity="0.53" class="bar fb" style="animation-delay:0.94s"/>
+<text x="179" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">AA</text><rect x="197" y="115.8" width="18" height="49.2" rx="3" fill="#60A5FA" fill-opacity="0.46" class="bar fb" style="animation-delay:1.03s"/>
+<text x="206" y="182" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9AA6">G4</text></g>
+</svg>
