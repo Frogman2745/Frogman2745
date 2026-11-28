@@ -45,7 +45,8 @@ Four years at CAL FIRE (2020–2024) as a firefighter, EMT, and air base manager
 ### 5. Tankerline · operations / AI operations
 **Problem:** in the first minutes of a wildfire, an air base decides which airtankers go to which fire, under supervision and daylight rules.
 **Built:** an OR-Tools CP-SAT solver proposes a plan, a separate validator re-checks it against hard rules, and a human approves it. A language model only reads dispatcher notes and finds SOP passages with page citations; it cannot assign an aircraft.
-**Result:** 0 hard-constraint violations across 120 seeded scenarios. On my own blind calls as a former air base manager, the solver agreed on 1 of 3, and the [live demo](https://tankerline.fly.dev) shows the two it got wrong. Synthetic scenarios; not for operational use. Repository is private for now.
+**Result:** 0 hard-constraint violations across 120 seeded scenarios. On my own blind calls as a former air base manager, the solver agreed on 1 of 3, and the [live demo](https://tankerline.fly.dev) shows the two it got wrong. CI runs 711 unit tests and 17 browser tests against the production Docker image ([latest run](https://github.com/Frogman2745/tankerline/actions/runs/42547645314)). Synthetic scenarios; not for operational use.
+[Repo](https://github.com/Frogman2745/tankerline) · [Live demo](https://tankerline.fly.dev) · [Case study](https://froghausstudios.com/work/tankerline-wildfire-allocation)
 
 ### 6. Froghaus Studios · client work
 Websites for small businesses, from discovery through deployment and handoff, so the owner can run the site afterward. Currently building the website and service-request system for SoCal Marine Services LLC (in progress). [froghausstudios.com](https://froghausstudios.com) is my own build.

@@ -86,6 +86,7 @@ Open to remote or Southern California.
 | Résumé | https://froghausstudios.com/Nicholas-Marnocha-Resume.pdf |
 | LinkedIn | https://www.linkedin.com/in/nicholas-m-a36726260 |
 | Tankerline live demo | https://tankerline.fly.dev |
+| Tankerline repo (public since 2026-11-27) | https://github.com/Frogman2745/tankerline |
 
 ## Surfaces derived from this file
 
