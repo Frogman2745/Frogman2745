@@ -14,7 +14,7 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 
 ## Selected work
 
-<a href="https://github.com/Frogman2745/Security-Evidence-Workbench"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
+<a href="https://frogman2745.github.io/Security-Evidence-Workbench/"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
 <a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://github.com/Frogman2745/Three-Way-Match-Reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
 <a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/card-osiris.svg" width="49%" alt="OSIRIS tactical map: wildfire-operations simulation, 54 tests in CI, synthetic data"></a>
 
@@ -22,7 +22,7 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 **Problem:** a public list of exploited vulnerabilities doesn't tell a team which of its own assets to review first, or leave a record of why.\
 **Built:** a review queue that matches the [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog against a sample asset inventory, holds every match for a person to confirm, keeps a log of each decision that shows if it was edited later, and maps the evidence to NIST CSF 2.0.\
 **Check it:** `python validate_feed.py` confirms all 1,769 entries match the exact CISA snapshot; `python test_review_app.py` edits a saved decision and shows the edit being caught.\
-[Repo](https://github.com/Frogman2745/Security-Evidence-Workbench) · [Screenshot of the running app](https://github.com/Frogman2745/Security-Evidence-Workbench/blob/main/docs/overview.png) · [Case study](https://froghausstudios.com/work/security-evidence-workbench)
+[Live demo](https://frogman2745.github.io/Security-Evidence-Workbench/) · [Repo](https://github.com/Frogman2745/Security-Evidence-Workbench) · [Screenshot of the running app](https://github.com/Frogman2745/Security-Evidence-Workbench/blob/main/docs/overview.png) · [Case study](https://froghausstudios.com/work/security-evidence-workbench)
 
 ### 2. Cyber Disclosure Evidence Monitor · GRC
 **Problem:** public companies must now describe their cybersecurity governance in their annual 10-K, and summaries of those disclosures drift from what the filing actually says.\
