@@ -16,7 +16,7 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 
 <a href="https://frogman2745.github.io/Security-Evidence-Workbench/"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
 <a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://github.com/Frogman2745/Three-Way-Match-Reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
-<a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/card-osiris.svg" width="49%" alt="OSIRIS tactical map: wildfire-operations simulation, 54 tests in CI, synthetic data"></a>
+<a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://osiris-tactical-radar.fly.dev"><img src="assets/card-osiris.svg" width="49%" alt="OSIRIS tactical map: wildfire-operations simulation, 54 tests in CI, synthetic data"></a>
 
 ### 1. Security Evidence Workbench · GRC / security analyst
 **Problem:** a public list of exploited vulnerabilities doesn't tell a team which of its own assets to review first, or leave a record of why.\
@@ -53,9 +53,9 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 **Built:** a React 19 + TypeScript simulation that puts them on one screen: a Canvas 2D statewide map of aircraft, bases, and incidents with click-through aircraft dossiers, base allocation, and a pipeline view, plus a WebSocket server for shared sessions.\
 **Check it:** `npm ci && npm test` runs 54 Vitest tests, which CI also runs with a type check and a production build. All data is synthetic; there is no connection to any agency system.
 
-<a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/osiris-tactical-map.jpg" width="100%" alt="OSIRIS tactical map: statewide California map with simulated airtankers, bases and incidents, and a selected aircraft's dossier (synthetic data)"></a>
+<a href="https://osiris-tactical-radar.fly.dev"><img src="assets/osiris-tactical-map.jpg" width="100%" alt="OSIRIS tactical map: statewide California map with simulated airtankers, bases and incidents, and a selected aircraft's dossier (synthetic data)"></a>
 
-[Repo](https://github.com/Frogman2745/osiris-tactical-radar) · [Case study](https://froghausstudios.com/work/osiris-wildfire-operations)
+[Live demo](https://osiris-tactical-radar.fly.dev) · [Repo](https://github.com/Frogman2745/osiris-tactical-radar) · [Case study](https://froghausstudios.com/work/osiris-wildfire-operations)
 
 ### 7. Froghaus Studios · client work
 Websites for small businesses, from discovery through deployment and handoff, so the owner can run the site afterward. Currently building the website and service-request system for SoCal Marine Services LLC (in progress). [froghausstudios.com](https://froghausstudios.com) is my own build.
