@@ -27,8 +27,9 @@
     <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 </defs>
+<clipPath id="card"><rect x="1" y="1" width="578" height="298" rx="18"/></clipPath>
 <rect x="1" y="1" width="578" height="298" rx="18" fill="#0E0E14" stroke="#23232D"/>
-<circle cx="520" cy="40" r="150" fill="url(#glow)"/>
+<circle cx="520" cy="40" r="150" fill="url(#glow)" clip-path="url(#card)"/>
 <rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="#F87171" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>
 <g class="rise" style="animation-delay:.05s">
   <circle cx="34" cy="38" r="4.5" fill="#F87171" class="blink"/>
