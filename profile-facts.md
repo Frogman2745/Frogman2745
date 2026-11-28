@@ -119,6 +119,7 @@ Open to remote or Southern California.
 | LinkedIn | https://www.linkedin.com/in/nicholas-m-a36726260 |
 | Tankerline live demo | https://tankerline.fly.dev |
 | Tankerline repo (public since 2026-11-27) | https://github.com/Frogman2745/tankerline |
+| Three-Way Match repo (public since 2026-11-28) | https://github.com/Frogman2745/Three-Way-Match-Reconciliation |
 
 ## Surfaces derived from this file
 
