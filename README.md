@@ -8,7 +8,7 @@
 
 <img src="assets/headline.svg" width="100%" alt="Former CAL FIRE air base manager building security, data, and automation tools. Open to security / GRC, data and reporting, operations and logistics, AI operations.">
 
-Four years at CAL FIRE (2020–2024) as a firefighter, EMT, and air base manager, running helicopter and air tanker operations. Now I build security-compliance tools, data analysis, and automation. Each project below says where its data comes from, how to check the result, and what it does not prove.
+Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–2022 as an air base manager running helicopter and air tanker operations. Now I build security-compliance tools, data analysis, and automation. Each project below says where its data comes from, how to check the result, and what it does not prove.
 
 [Résumé (PDF)](https://froghausstudios.com/Nicholas-Marnocha-Resume.pdf) · [Portfolio](https://froghausstudios.com) · [LinkedIn](https://www.linkedin.com/in/nicholas-m-a36726260/) · nick@froghausstudios.com
 
@@ -69,7 +69,7 @@ Websites for small businesses, from discovery through deployment and handoff, so
 
 <img src="assets/timeline.svg" width="100%" alt="Career timeline: Seal Beach Lifeguard Association 2014–2020; CAL FIRE air base manager, firefighter and EMT 2020–2024; Gold's Gym SoCal 2024–2025; Froghaus Studios 2025–now; WGU B.S. Cybersecurity & Information Assurance begins January 2027.">
 
-- **CAL FIRE, Air Base Manager / Firefighter / EMT (May 2020 – Feb 2024):** ran a helicopter and air tanker base (Black Hawk, Super Huey, S-2, OV-10, C-130), sequencing aircraft, crews, and retardant loads under time pressure.
+- **CAL FIRE, Air Base Manager / Firefighter / EMT (May 2020 – Feb 2024):** as air base manager (2021–2022), ran a helicopter and air tanker base (Black Hawk, Super Huey, S-2, OV-10, C-130), sequencing aircraft, crews, and retardant loads under time pressure.
 - Reconciled retardant load tickets and manifests against delivered quantities and escalated discrepancies before dispatch.
 - Kept aircraft and crew status current in dispatch resource-tracking systems and reported to incident command.
 - **Gold's Gym SoCal, Maintenance & Logistics Manager (Aug 2024 – Jun 2025):** facility maintenance, procurement, and replacement planning.
