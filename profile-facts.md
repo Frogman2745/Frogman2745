@@ -88,7 +88,7 @@ Rules:
 |---|---|---|---|
 | Founder & developer | Froghaus Studios (web design & development) | Jul 2025 – present | — |
 | Maintenance & Logistics Manager | Gold's Gym SoCal | Aug 2024 – Jun 2025 | — |
-| Air Base Manager / Firefighter / EMT | CAL FIRE, Humboldt County, CA | May 2020 – Feb 2024 | "four years" (Nick's choice; dates are always shown next to it on the résumé) |
+| Air Base Manager / Firefighter / EMT | CAL FIRE, Humboldt County, CA | May 2020 – Feb 2024 | "four years" at CAL FIRE (Nick's choice). **Air base manager 2021–2022** (Nick, 2026-11-28); firefighter / EMT the rest of the time. Never imply four years as manager. |
 | Area Supervisor / JG Instructor / Deck Hand & Rescue Diver | Seal Beach Lifeguard Association | May 2014 – Jun 2020 | "six years" |
 
 Aircraft at the CAL FIRE base: Black Hawk, Super Huey, S-2, OV-10, C-130.
