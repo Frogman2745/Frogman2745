@@ -13,6 +13,7 @@ Last confirmed by Nick: 2026-11-27.
 | Name | Nicholas Marnocha (goes by Nick) |
 | Location | Huntington Beach, CA |
 | Public email | nick@froghausstudios.com |
+| Résumé email | n.marnocha27@gmail.com (personal; Nick's choice for the résumé, 2026-11-28) |
 | Work eligibility | U.S. Person (export-control eligible) |
 
 ## Education
