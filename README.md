@@ -15,7 +15,7 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 ## Selected work
 
 <a href="https://github.com/Frogman2745/Security-Evidence-Workbench"><img src="assets/card-security-evidence-workbench.svg" width="49%" alt="Security Evidence Workbench: 1,769 CISA KEV entries, every review decision logged"></a> <a href="https://github.com/Frogman2745/Cyber-Disclosure-Evidence-Monitor"><img src="assets/card-cyber-disclosure-monitor.svg" width="49%" alt="Cyber Disclosure Evidence Monitor: 6 of 6 disclosure passages matched in three 10-K filings"></a>
-<a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://froghausstudios.com/work/three-way-match-reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
+<a href="https://github.com/Frogman2745/Airline-Reliability-Analytics"><img src="assets/card-airline-reliability.svg" width="49%" alt="Airline Reliability Analytics: 1,158,590 flights reconciled"></a> <a href="https://github.com/Frogman2745/Three-Way-Match-Reconciliation"><img src="assets/card-three-way-match.svg" width="49%" alt="Three-Way Match: 96% precision, 84.4% recall against seeded ground truth"></a>
 <a href="https://tankerline.fly.dev"><img src="assets/card-tankerline.svg" width="49%" alt="Tankerline: 0 hard-constraint violations across 120 seeded scenarios"></a> <a href="https://github.com/Frogman2745/osiris-tactical-radar"><img src="assets/card-osiris.svg" width="49%" alt="OSIRIS tactical map: wildfire-operations simulation, 54 tests in CI, synthetic data"></a>
 
 ### 1. Security Evidence Workbench · GRC / security analyst
@@ -39,8 +39,8 @@ Four years at CAL FIRE (2020–2024) as a firefighter and EMT, including 2021–
 ### 4. Three-Way Match & Inventory Reconciliation · data / operations analyst
 **Problem:** purchase orders, receiving records, and invoices disagree, and an audit has to show which exceptions are real.\
 **Built:** 12 SQL/Python audit rules over a frozen SQLite dataset for a fictional fire-retardant supplier, an Excel cross-check, and a five-page Power BI report.\
-**Result:** 43,020 rule checks produced 200 findings on 191 records. Scored against a hidden answer key: 96% precision and 84.4% recall under lenient matching, 66% and 70% on exact records. Synthetic data; 10 of the 12 rules were AI-generated and are labeled that way, and the scoring is how I checked them.\
-[Report (PDF)](https://froghausstudios.com/downloads/three-way-match-report.pdf) · [Case study](https://froghausstudios.com/work/three-way-match-reconciliation)
+**Check it:** `python scoring/score_audit.py` rescores the frozen audit against the published answer key: 43,020 rule checks, 200 findings on 191 records, 96% precision and 84.4% recall under lenient matching, 66% and 70% on exact records. Synthetic data; 10 of the 12 rules were AI-generated and are labeled that way, and the scoring is how I checked them.\
+[Repo](https://github.com/Frogman2745/Three-Way-Match-Reconciliation) · [Report (PDF)](https://froghausstudios.com/downloads/three-way-match-report.pdf) · [Case study](https://froghausstudios.com/work/three-way-match-reconciliation)
 
 ### 5. Tankerline · operations / AI operations
 **Problem:** in the first minutes of a wildfire, an air base decides which airtankers go to which fire, under supervision and daylight rules.\
