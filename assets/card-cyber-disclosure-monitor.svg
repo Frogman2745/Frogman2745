@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Cyber Disclosure Evidence Monitor: 6 of 6 anchors matched in Microsoft, Alphabet and Amazon 10-K filings">
+<title>Cyber Disclosure Evidence Monitor: 6 of 6 anchors matched in Microsoft, Alphabet and Amazon 10-K filings</title>
+<style>
+  .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+  .fb{transform-box:fill-box}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+  @keyframes fade{from{opacity:0}}
+  @keyframes edge{to{stroke-dashoffset:-1000}}
+  @keyframes blink{50%{opacity:.15}}
+  .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  .edge{stroke-dasharray:90 910;animation:edge 7s linear infinite}
+  .blink{animation:blink 1.4s steps(2) infinite}
+  @keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}60%{transform:translateY(96px);opacity:1}70%,100%{transform:translateY(96px);opacity:0}}
+.scan{animation:scan 3.6s ease-in-out infinite}
+@keyframes tick{0%,58%{opacity:0;transform:scale(.4)}66%,100%{opacity:1;transform:scale(1)}}
+.tick{transform-box:fill-box;transform-origin:center;animation:tick 3.6s ease-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#10B981"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="#0E0E14" stroke="#23232D"/>
+<circle cx="520" cy="40" r="150" fill="url(#glow)"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="#A78BFA" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>
+<g class="rise" style="animation-delay:.05s">
+  <circle cx="34" cy="38" r="4.5" fill="#A78BFA" class="blink"/>
+  <text x="46" y="42" class="mono" font-size="11.5" letter-spacing="1.6" fill="#9A9AA6">02 · GRC</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+  <text x="28" y="84" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Cyber Disclosure</text>
+  <text x="28" y="114" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Evidence Monitor</text>
+</g>
+<g class="rise" style="animation-delay:.3s">
+  <text x="28" y="180" class="sans" font-size="38" font-weight="800" fill="#A78BFA">6 / 6</text>
+  <text x="28" y="204" class="mono" font-size="12" fill="#9A9AA6">10-K Item 1C anchors matched</text>
+</g>
+<g class="rise" style="animation-delay:0.55s"><rect x="28" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="35" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Python</text></g><g class="rise" style="animation-delay:0.61s"><rect x="95.6" y="248" width="82" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="102.6" y="264" class="mono" font-size="11.5" fill="#9A9AA6">SEC EDGAR</text></g><g class="rise" style="animation-delay:0.67s"><rect x="186.0" y="248" width="90" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="193.0" y="264" class="mono" font-size="11.5" fill="#9A9AA6">hash chain</text></g>
+<g transform="translate(330 58)"><g>
+  <rect x="0" y="10" width="64" height="150" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="32" y="28" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#F5F5F7">MSFT</text>
+  <rect x="10" y="36" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="48" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="60" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="72" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="84" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="96" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="108" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="120" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="10" y="132" width="36" height="4" rx="2" fill="#4A4A55"/>
+  <rect x="6" y="34" width="52" height="10" rx="3" fill="#A78BFA" fill-opacity=".35" class="scan" style="animation-delay:0.0s"/>
+  <g class="tick" style="animation-delay:0.0s"><circle cx="32" cy="176" r="10" fill="#A78BFA"/>
+  <path d="M27 176 l4 4 l7 -8" stroke="#0E0E14" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g><g>
+  <rect x="72" y="10" width="64" height="150" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="104" y="28" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#F5F5F7">GOOGL</text>
+  <rect x="82" y="36" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="48" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="60" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="72" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="84" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="96" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="108" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="120" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="82" y="132" width="36" height="4" rx="2" fill="#4A4A55"/>
+  <rect x="78" y="34" width="52" height="10" rx="3" fill="#A78BFA" fill-opacity=".35" class="scan" style="animation-delay:0.6s"/>
+  <g class="tick" style="animation-delay:0.6s"><circle cx="104" cy="176" r="10" fill="#A78BFA"/>
+  <path d="M99 176 l4 4 l7 -8" stroke="#0E0E14" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g><g>
+  <rect x="144" y="10" width="64" height="150" rx="6" fill="#ffffff06" stroke="#23232D"/>
+  <text x="176" y="28" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#F5F5F7">AMZN</text>
+  <rect x="154" y="36" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="48" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="60" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="72" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="84" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="96" width="36" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="108" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="120" width="48" height="4" rx="2" fill="#4A4A55"/><rect x="154" y="132" width="36" height="4" rx="2" fill="#4A4A55"/>
+  <rect x="150" y="34" width="52" height="10" rx="3" fill="#A78BFA" fill-opacity=".35" class="scan" style="animation-delay:1.2s"/>
+  <g class="tick" style="animation-delay:1.2s"><circle cx="176" cy="176" r="10" fill="#A78BFA"/>
+  <path d="M171 176 l4 4 l7 -8" stroke="#0E0E14" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g></g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Froghaus Studios: web design and development; client site for SoCal Marine Services in progress">
+<title>Froghaus Studios: web design and development; client site for SoCal Marine Services in progress</title>
+<style>
+  .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+  .fb{transform-box:fill-box}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+  @keyframes fade{from{opacity:0}}
+  @keyframes edge{to{stroke-dashoffset:-1000}}
+  @keyframes blink{50%{opacity:.15}}
+  .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  .edge{stroke-dasharray:90 910;animation:edge 7s linear infinite}
+  .blink{animation:blink 1.4s steps(2) infinite}
+  @keyframes cur{0%,100%{transform:translate(0,0)}50%{transform:translate(-60px,-50px)}}
+.cur{animation:cur 5s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#10B981"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="#0E0E14" stroke="#23232D"/>
+<circle cx="520" cy="40" r="150" fill="url(#glow)"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="#A78BFA" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>
+<g class="rise" style="animation-delay:.05s">
+  <circle cx="34" cy="38" r="4.5" fill="#A78BFA" class="blink"/>
+  <text x="46" y="42" class="mono" font-size="11.5" letter-spacing="1.6" fill="#9A9AA6">07 · CLIENT WORK</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+  <text x="28" y="84" class="sans" font-size="25" font-weight="700" fill="#F5F5F7">Froghaus Studios</text>
+  
+</g>
+<g class="rise" style="animation-delay:.3s">
+  <text x="28" y="162" class="sans" font-size="38" font-weight="800" fill="#A78BFA">1 client</text>
+  <text x="28" y="186" class="mono" font-size="12" fill="#9A9AA6">SoCal Marine Services · in progress</text>
+</g>
+<g class="rise" style="animation-delay:0.55s"><rect x="28" y="248" width="52" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="35" y="264" class="mono" font-size="11.5" fill="#9A9AA6">React</text></g><g class="rise" style="animation-delay:0.61s"><rect x="88.0" y="248" width="60" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="95.0" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Vercel</text></g><g class="rise" style="animation-delay:0.67s"><rect x="155.6" y="248" width="44" height="24" rx="12" fill="#ffffff08" stroke="#23232D"/><text x="162.6" y="264" class="mono" font-size="11.5" fill="#9A9AA6">Node</text></g>
+<g transform="translate(330 58)"><rect x="0" y="0" width="230" height="190" rx="10" fill="#ffffff06" stroke="#23232D"/>
+<rect x="0" y="0" width="230" height="26" rx="10" fill="#ffffff08"/>
+<circle cx="14" cy="13" r="4" fill="#F87171"/><circle cx="28" cy="13" r="4" fill="#F5A623"/><circle cx="42" cy="13" r="4" fill="#10B981"/>
+<rect x="58" y="7" width="160" height="12" rx="6" fill="#ffffff0a"/><text x="66" y="17" class="mono" font-size="8.5" fill="#9A9AA6">froghausstudios.com</text><rect x="12" y="40" width="206" height="34" rx="5" fill="#A78BFA" fill-opacity="0.35" class="rise" style="animation-delay:0.50s"/><rect x="12" y="82" width="98" height="54" rx="5" fill="#60A5FA" fill-opacity="0.25" class="rise" style="animation-delay:0.65s"/><rect x="118" y="82" width="100" height="54" rx="5" fill="#F5A623" fill-opacity="0.25" class="rise" style="animation-delay:0.80s"/><rect x="12" y="144" width="206" height="12" rx="5" fill="#4A4A55" fill-opacity="1" class="rise" style="animation-delay:0.95s"/><rect x="12" y="162" width="150" height="12" rx="5" fill="#4A4A55" fill-opacity="1" class="rise" style="animation-delay:1.10s"/><path d="M180 120 l0 16 l4 -4 l4 8 l3 -1 l-4 -8 l6 0 z" fill="#F5F5F7" class="cur"/></g>
+</svg>
