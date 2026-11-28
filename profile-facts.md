@@ -61,6 +61,8 @@ Name on the certificates varies: "Nicholas John Marnocha" (AWS, some Google), "N
 | Stay Ahead of the AI Curve | Google AI Essentials | Aug 4, 2026 | VSE5DAF3EO9K |
 | AI for App Deployment | **Standalone** (not in the 7-course Google AI program) | Aug 15, 2026 | KP0DYXPDKCGD |
 
+AI for App Deployment stays off the profile and résumé (Nick's decision, 2026-11-28).
+
 Two file names overstate what the certificate says. Never copy a credential from a file name:
 - "Coursera - AI App Development Professional (KP0DYXPDKCGD).pdf" is the single course **AI for
   App Deployment**, not a professional certificate.
