@@ -56,8 +56,10 @@ def svg(w, h, body, extra_css="", label=""):
 
 
 def frame(w, h, accent):
-    return f"""<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="{PANEL}" stroke="{LINE}"/>
-<circle cx="{w-60}" cy="40" r="150" fill="url(#glow)"/>
+    # The glow is clipped to the card so it can't show square edges past the rounded corner.
+    return f"""<clipPath id="card"><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18"/></clipPath>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="{PANEL}" stroke="{LINE}"/>
+<circle cx="{w-60}" cy="40" r="150" fill="url(#glow)" clip-path="url(#card)"/>
 <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="none" stroke="{accent}" stroke-width="2" pathLength="1000" class="edge" opacity=".9"/>"""
 
 
