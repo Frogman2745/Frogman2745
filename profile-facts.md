@@ -28,7 +28,13 @@ Never write: "B.S. Computer Science", "enrolled at WGU" (before Jan 2027), "seco
 
 ## Certifications
 
-Names are copied from the certificate files in `FROGHAUSSTUDIOS/frontend/public/certs/`.
+Names are copied from the text of the certificate files themselves, not from their file names.
+Master copies: `OneDrive\Documents\Certificates\01 - AI & Tech (Coursera, Anthropic, Google, AWS)\`
+(17 files, checked 2026-11-28). Some public copies are in `FROGHAUSSTUDIOS/frontend/public/certs/`.
+Name on the certificates varies: "Nicholas John Marnocha" (AWS, some Google), "Nicholas Marnocha"
+(other Google), "Nick Marnocha" (Anthropic).
+
+**Programs (list these):**
 
 | Exact name on certificate | Issuer / delivery | Date | Verify |
 |---|---|---|---|
@@ -37,6 +43,29 @@ Names are copied from the certificate files in `FROGHAUSSTUDIOS/frontend/public/
 | Google AI Essentials (Specialization, 5 courses) | Google via Coursera | Aug 4, 2026 | coursera.org/verify/specialization/XF9HXJGP5L0S |
 | AI Fluency: Framework & Foundations | Anthropic (certificate of completion) | 2026 | PDF on file |
 | Claude 101 | Anthropic (certificate of completion) | 2026 | PDF on file |
+
+**Single courses (on file; most are parts of the programs above, so don't list them separately):**
+
+| Course (exact title) | Part of | Date | Coursera verify ID |
+|---|---|---|---|
+| Getting Started with AWS Generative AI for Developers | AWS program | Aug 26, 2026 | Y1NZZ6LJECXN |
+| Generative AI Applications with Amazon Bedrock | AWS program | Sep 1, 2026 | H6ZE0L0DIORD |
+| Amazon Bedrock Customization, Optimization & Automation | AWS program | Sep 1, 2026 | VTDKMVRZJOIC |
+| AI Fundamentals | Google AI program | Aug 5, 2026 | 9XHN5UITJ8FB |
+| AI for Brainstorming and Planning | Google AI program | Aug 6, 2026 | 4K0GRH29WKA5 |
+| AI for Research and Insights | Google AI program | Aug 10, 2026 | XOZBSEA7LT6I |
+| AI for Writing and Communicating | Google AI program | Aug 10, 2026 | 8WHN9GVWJ2DH |
+| AI for Content Creation | Google AI program | Aug 10, 2026 | J9W0J3OXUFOG |
+| AI for Data Analysis | Google AI program | Aug 10, 2026 | MO8XJVUFRV9Y |
+| AI for App Building | Google AI program | Aug 11, 2026 | 57VUODOYM0FR |
+| Stay Ahead of the AI Curve | Google AI Essentials | Aug 4, 2026 | VSE5DAF3EO9K |
+| AI for App Deployment | **Standalone** (not in the 7-course Google AI program) | Aug 15, 2026 | KP0DYXPDKCGD |
+
+Two file names overstate what the certificate says. Never copy a credential from a file name:
+- "Coursera - AI App Development Professional (KP0DYXPDKCGD).pdf" is the single course **AI for
+  App Deployment**, not a professional certificate.
+- "Google - AI Essentials Professional Certificate (…XF9HXJGP5L0S).pdf" is a **Specialization**,
+  not a Professional Certificate.
 
 Rules:
 - The AWS and Google items are **Coursera professional certificates**, not proctored exams.
